@@ -1965,6 +1965,16 @@ Scour.com:
     params:
       - '/search\/[^\/]+\/(.*)/'
     backlink: 'search/web/{k}'
+Search by Hottub:
+  -
+    urls:
+      - hottub.tech
+    params:
+      - q
+    backlink: '?q={k}'
+    hiddenkeyword:
+      - '/^$/'
+      - '/'
 Search.ch:
   -
     urls:
